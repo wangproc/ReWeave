@@ -14,6 +14,7 @@
 
 <p>
   <a href="#method">Method</a> &nbsp;·&nbsp;
+  <a href="#results">Results</a> &nbsp;·&nbsp;
   <a href="#installation">Installation</a> &nbsp;·&nbsp;
   <a href="#data-preparation">Data Preparation</a> &nbsp;·&nbsp;
   <a href="#training">Training</a> &nbsp;·&nbsp;
@@ -32,18 +33,25 @@
 
 ## ✨ Method
 
-ReWeave combines historical identity matching with event-supported trajectory
-revision for frame–event multi-object tracking.
+ReWeave uses frame–event history to match identities and event motion to revise
+trajectory connections.
 
-- **Memory-Conditioned Identity Matching (MCIM)** compares each candidate with a
-  trajectory's recent frame–event history to distinguish ambiguous identities.
-- **Event-Supported Identity Revision (EIR)** compares competing connections
-  between short tracklets using event-derived motion, appearance, and geometry.
-  One-to-one path selection revises identity links while retaining the selected
-  observation boxes.
+- **MCIM** matches candidates against recent frame–event history.
+- **EIR** combines event motion, appearance, and geometry to revise tracklet links.
 
-The supplementary material accompanying the manuscript provides dataset,
-implementation, and experimental details.
+<a id="results"></a>
+
+## 📊 Results
+
+Final ReWeave results reported in the manuscript:
+
+| Dataset | HOTA ↑ | DetA ↑ | AssA ↑ | MOTA ↑ | IDF1 ↑ |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **FEMOT** | **50.3** | 48.2 | 53.8 | 54.3 | **64.2** |
+| **DSEC-ID** | **59.4** | 54.3 | 65.4 | 59.9 | **69.4** |
+
+See the supplementary material for dataset protocols, implementation settings,
+and additional experiments.
 
 <a id="installation"></a>
 
