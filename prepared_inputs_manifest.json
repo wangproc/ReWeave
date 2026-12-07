@@ -1,0 +1,481 @@
+{
+  "version": "1.0.0",
+  "files": {
+    "bank/holdout6/dvSave-2024_06_05_16_04_40.npz": {
+      "bytes": 8285270,
+      "sha256": "ab8a74d6aa78a4c965fc0de7ba2ad6cbc36363b4a298fe1d0cfcaf767882f36e"
+    },
+    "bank/holdout6/dvSave-2024_06_07_18_32_02.npz": {
+      "bytes": 3237806,
+      "sha256": "56509ff7687c2de84ce65d74559075e1645d345f8ba1ebab1e03ef2b531932c1"
+    },
+    "bank/holdout6/dvSave-2024_06_17_18_07_36.npz": {
+      "bytes": 2793349,
+      "sha256": "8187eb348423e419e6bd4771d1e77a3dffd954b72a7befb95077867cff5c3699"
+    },
+    "bank/holdout6/dvSave-2024_06_19_18_15_46.npz": {
+      "bytes": 2680290,
+      "sha256": "29534565ea930d8fbf0fe6e359f7ae14b1de09fd892320762ab64a1f251c1481"
+    },
+    "bank/holdout6/dvSave-2024_06_26_18_25_35.npz": {
+      "bytes": 2879060,
+      "sha256": "f4ca0ad0c9ce4a212b76d545daa2768c47a9098900d646feae9065006bcf1197"
+    },
+    "bank/holdout6/dvSave-2024_07_13_11_43_55.npz": {
+      "bytes": 1836680,
+      "sha256": "2e6aaa25303b5d1d66207f701bfe25cee24abef87c7857d2b283df4d1478a17a"
+    },
+    "bank/test20/dvSave-2024_06_04_18_07_37.npz": {
+      "bytes": 3342085,
+      "sha256": "83bce55bd6535343476ed38a24336d061480038bee3960e248c28d071ad16bb0"
+    },
+    "bank/test20/dvSave-2024_06_05_11_51_07.npz": {
+      "bytes": 1249651,
+      "sha256": "9fbbda360c64a072e286a5d066b2221af19f93bbe7ee2063c5a914f9b32f2532"
+    },
+    "bank/test20/dvSave-2024_06_05_18_10_18.npz": {
+      "bytes": 3010221,
+      "sha256": "d43da1d2809ae07957fc55d243eb4ea57b4854a5f123661b630b552aef96693f"
+    },
+    "bank/test20/dvSave-2024_06_06_20_42_02.npz": {
+      "bytes": 1189053,
+      "sha256": "493391be25838f6b7f10e0179d683667b38d3b18856f96ab8e469d4db7bdcc53"
+    },
+    "bank/test20/dvSave-2024_06_07_18_45_08.npz": {
+      "bytes": 2777849,
+      "sha256": "2ca483c1b95faf4e18b3d5be2dfa256db4ba3a1a63549e58199e88e696cd7928"
+    },
+    "bank/test20/dvSave-2024_06_11_11_25_12.npz": {
+      "bytes": 7166732,
+      "sha256": "6df6e34292356fcba0c769bf8162d32be137588ff915421d037480fb7a9cabad"
+    },
+    "bank/test20/dvSave-2024_06_11_12_14_56.npz": {
+      "bytes": 1531528,
+      "sha256": "d746382e1f498b38baf9e55a9e79604d09e7e7bfe164060d21e4a8f63f7a7669"
+    },
+    "bank/test20/dvSave-2024_06_12_17_54_58.npz": {
+      "bytes": 1980499,
+      "sha256": "9949aa14d987698e2b44ab6aa186cf1d633e29d77541be3a2095116953a52be0"
+    },
+    "bank/test20/dvSave-2024_06_17_18_12_17.npz": {
+      "bytes": 2422054,
+      "sha256": "803f9e1c7f5892089d9f79224e4d3e8361989e3da1dec6a32da200a9a59b0637"
+    },
+    "bank/test20/dvSave-2024_06_19_18_10_49.npz": {
+      "bytes": 3147691,
+      "sha256": "6be5a57933f4af2d96e03fbdb1f236fa1a11cd55af4812dee65c4f112f6b04a1"
+    },
+    "bank/test20/dvSave-2024_06_24_19_41_23.npz": {
+      "bytes": 1551872,
+      "sha256": "c6dbc22beaefff7eaedeea889345b7f11f6f5f790a28a16e7bc6044ef501b72e"
+    },
+    "bank/test20/dvSave-2024_06_26_18_22_35.npz": {
+      "bytes": 2086479,
+      "sha256": "4b607a2b9b31c257f8a537432b0e034fddd2d8681ea6d8c06a1563a6d477134b"
+    },
+    "bank/test20/dvSave-2024_06_26_18_30_45.npz": {
+      "bytes": 2043416,
+      "sha256": "eb4b6bad88b1211a5709420d86c61efbab655120e80e7bd62d6bc39709448760"
+    },
+    "bank/test20/dvSave-2024_06_28_11_39_40.npz": {
+      "bytes": 3060307,
+      "sha256": "b5ec250d079944042f9f6e5a0cdacd5e91064119ae137bd47c79b34083ed0d9b"
+    },
+    "bank/test20/dvSave-2024_06_28_12_29_03.npz": {
+      "bytes": 400817,
+      "sha256": "93559be7f3fabffbdbd332df9ada9bd83e5833d0ae3edb95740d7e2e56172dc9"
+    },
+    "bank/test20/dvSave-2024_06_28_12_44_53.npz": {
+      "bytes": 849787,
+      "sha256": "ea9357811ab8a5b56f53929847076b289901db8c51dbddea27c0d3d034f8d34d"
+    },
+    "bank/test20/dvSave-2024_07_13_11_09_04.npz": {
+      "bytes": 1673302,
+      "sha256": "66d928d3da354f70ce4e4e87f62a3b40b43a420f83667ecf5a11297e2f8c6845"
+    },
+    "bank/test20/dvSave-2024_07_13_11_12_04.npz": {
+      "bytes": 2063507,
+      "sha256": "77304786984ebdeda962d35f3d8bf689c848e639ff3a223e776aeb71e20c8218"
+    },
+    "bank/test20/dvSave-2024_07_13_11_57_13.npz": {
+      "bytes": 1367455,
+      "sha256": "ff49e09497ace9f279d7ea209890fb26eadc6b678e386951466d673faeeb400f"
+    },
+    "bank/test20/dvSave-2024_07_13_12_13_08.npz": {
+      "bytes": 5654745,
+      "sha256": "632e8837f976fda0c78272a84199310f5a3866269c4b4f3faca6cfbf141a14ec"
+    },
+    "bank/train19/dvSave-2024_06_03_19_25_56.npz": {
+      "bytes": 8644607,
+      "sha256": "01f3753a16c373217966dc4205ebbdbb2e34aeaac244abd685367e31dc9df389"
+    },
+    "bank/train19/dvSave-2024_06_04_18_13_19.npz": {
+      "bytes": 3171625,
+      "sha256": "2bdb0608c596538200a0cf9c198cc6b5fcf508bff3d4c0ef286c649710d6d4a6"
+    },
+    "bank/train19/dvSave-2024_06_05_11_54_07.npz": {
+      "bytes": 916278,
+      "sha256": "5b312f4e9cfef46a6e10f5cef7e9adb33b4965f8ea77b36b49dbcb88702c7b12"
+    },
+    "bank/train19/dvSave-2024_06_05_18_19_55.npz": {
+      "bytes": 5019870,
+      "sha256": "39da34dcdd8085406bcfb829d26b1b9dbb79b574b46d1284b97ba36a7acb59f1"
+    },
+    "bank/train19/dvSave-2024_06_07_11_25_12.npz": {
+      "bytes": 6114250,
+      "sha256": "aab82f529340aca9745bc11094126317b02805f0ac0d5924d77fb062d76ab104"
+    },
+    "bank/train19/dvSave-2024_06_07_18_15_42.npz": {
+      "bytes": 1703543,
+      "sha256": "9399c97202e7805082bb34352137c6feb78e8b42885bce0273ea0cbed7a43132"
+    },
+    "bank/train19/dvSave-2024_06_12_18_06_32.npz": {
+      "bytes": 2211486,
+      "sha256": "26938a99ceb4034a93e9219597ccefa56693a12d7e2af16c901b830b8d1f34f3"
+    },
+    "bank/train19/dvSave-2024_06_13_09_40_13.npz": {
+      "bytes": 9797882,
+      "sha256": "a086579dc944153cecbd4cf1de40771391d3d73f935a2069fad6b3563696431b"
+    },
+    "bank/train19/dvSave-2024_06_17_17_20_44.npz": {
+      "bytes": 4258902,
+      "sha256": "b26cd8f14c5775a2b048429b016b21900cb0d199874c156227eae80f3033b8c0"
+    },
+    "bank/train19/dvSave-2024_06_17_18_20_01.npz": {
+      "bytes": 1418191,
+      "sha256": "5b88944346116624941fdaa0668f8da0142b849486da01424353a766505ec6a5"
+    },
+    "bank/train19/dvSave-2024_06_18_11_29_48.npz": {
+      "bytes": 2654103,
+      "sha256": "41361f224927c4c13c56987597b1046f4481a48e414478143dd2a93dbd9ed40e"
+    },
+    "bank/train19/dvSave-2024_06_19_17_26_18.npz": {
+      "bytes": 1165441,
+      "sha256": "aa771de9c06c3693b12214b7f18bf0a158f3a2515b017e1169fbde568c2fad4d"
+    },
+    "bank/train19/dvSave-2024_06_20_11_24_48.npz": {
+      "bytes": 6312032,
+      "sha256": "394598660353110572f736a89472ee2e32f7667b30fb82a01e1c576b98d63744"
+    },
+    "bank/train19/dvSave-2024_06_20_19_48_11.npz": {
+      "bytes": 1120617,
+      "sha256": "3b280938a3c1ad6916e9a134820214edd4fe0fae16a44be3281620aad46a0e3d"
+    },
+    "bank/train19/dvSave-2024_06_26_17_38_16.npz": {
+      "bytes": 1923324,
+      "sha256": "9aa67711693148289e1a0f52ce9eefc72a038ced7897a721aae661cba747e3e8"
+    },
+    "bank/train19/dvSave-2024_06_26_18_35_59.npz": {
+      "bytes": 1792782,
+      "sha256": "797f7ae4fbccb6673617b19e9a4b26de774a80c3e3c4347fe5e957fe8f0120ea"
+    },
+    "bank/train19/dvSave-2024_06_28_11_08_18.npz": {
+      "bytes": 775214,
+      "sha256": "f185f2702e092b8280aa500e33a1534ec06263df346987486413a5c1093e0961"
+    },
+    "bank/train19/dvSave-2024_06_28_11_52_29.npz": {
+      "bytes": 2355073,
+      "sha256": "5b7d823ab48b3d8bd0aa9110fe0d1d49739ac61e9889abcaa40e56ed01feb7f8"
+    },
+    "bank/train19/dvSave-2024_07_13_12_22_34.npz": {
+      "bytes": 1365629,
+      "sha256": "06b559ecf3f2022814fbccb04756eeb1af0ddf14fb5f4fc06c701e70fefa23e9"
+    },
+    "event_support/holdout6/dvSave-2024_06_05_16_04_40.npz": {
+      "bytes": 3730488,
+      "sha256": "569ac9723980b439a3099062d0d6f0a33f8dd246b717dc859e3a2e9864d425f1"
+    },
+    "event_support/holdout6/dvSave-2024_06_07_18_32_02.npz": {
+      "bytes": 623470,
+      "sha256": "3af73e6aac2ce9a731902286793639314f581eeaed895d1bc5ca8da2b6a64d44"
+    },
+    "event_support/holdout6/dvSave-2024_06_17_18_07_36.npz": {
+      "bytes": 747242,
+      "sha256": "f21177b37af4526470d785da8fb9ae317d28437610583ceae233f17b291388c4"
+    },
+    "event_support/holdout6/dvSave-2024_06_19_18_15_46.npz": {
+      "bytes": 758860,
+      "sha256": "f04d21d03f54afddff438a2168b5c1201b874e8b5927f49dc1d9ba3788adfbe9"
+    },
+    "event_support/holdout6/dvSave-2024_06_26_18_25_35.npz": {
+      "bytes": 803225,
+      "sha256": "74fb29520935e9304710f9378745e478cf7440ef4e16d7642cfffb19ec500ab5"
+    },
+    "event_support/holdout6/dvSave-2024_07_13_11_43_55.npz": {
+      "bytes": 397227,
+      "sha256": "5cd7893da8f600cd061b5ab41341ae7bf58c11002b8ab1753bc56c6392cb05af"
+    },
+    "event_support/test20/dvSave-2024_06_04_18_07_37.npz": {
+      "bytes": 739898,
+      "sha256": "d4cb98ac91adfe3a69877bc1f9da4fc1f7983c7d85e06ff008f16ba2b245df79"
+    },
+    "event_support/test20/dvSave-2024_06_05_11_51_07.npz": {
+      "bytes": 320124,
+      "sha256": "6e5e1be0b7fcee61110ecd58ec71836d0b3ff802db12d52664ad21ac35b2e9a8"
+    },
+    "event_support/test20/dvSave-2024_06_05_18_10_18.npz": {
+      "bytes": 926309,
+      "sha256": "c5baa6388c1a7d57055c13f04b81b47ed808959278f3d25aa45a1e8bc61ec05e"
+    },
+    "event_support/test20/dvSave-2024_06_06_20_42_02.npz": {
+      "bytes": 370046,
+      "sha256": "e788c911b2cb1173a7da9f0bb344b32d0343491056fce11799db1f884d05b2b8"
+    },
+    "event_support/test20/dvSave-2024_06_07_18_45_08.npz": {
+      "bytes": 903410,
+      "sha256": "7dc61b1d76b5d50495d1cb4e2f7ed5bf262638c19f9dfbd949a6d014de0acbbf"
+    },
+    "event_support/test20/dvSave-2024_06_11_11_25_12.npz": {
+      "bytes": 2327229,
+      "sha256": "60cb1e9a73642320b22871e1717c9ed8952a98f0e94a5556277c36d117347ba4"
+    },
+    "event_support/test20/dvSave-2024_06_11_12_14_56.npz": {
+      "bytes": 1666056,
+      "sha256": "c1d46e289f784fe367456ca3052f6f2023e2e583adadd9fe76ac8d06c16dca24"
+    },
+    "event_support/test20/dvSave-2024_06_12_17_54_58.npz": {
+      "bytes": 356818,
+      "sha256": "6c2760944fe5f265372745f684ee1456f472e08c9b56cf0c53831e5896fd1c3e"
+    },
+    "event_support/test20/dvSave-2024_06_17_18_12_17.npz": {
+      "bytes": 546917,
+      "sha256": "5b9943714e1d9eec87cdf63fcd068b958fbc02bcafb97d338ec733b2bfe74502"
+    },
+    "event_support/test20/dvSave-2024_06_19_18_10_49.npz": {
+      "bytes": 796032,
+      "sha256": "26d7421fac6e7f148eb5800d6a45c00104833f5f2ef151fa1d15dd33d7ef510d"
+    },
+    "event_support/test20/dvSave-2024_06_24_19_41_23.npz": {
+      "bytes": 285502,
+      "sha256": "72979f2cf248e535929feaa8f34e8caea5d5787c23845f38893d0f93e6c244c5"
+    },
+    "event_support/test20/dvSave-2024_06_26_18_22_35.npz": {
+      "bytes": 500940,
+      "sha256": "5223b325e4a84f899cc23675b0598384dc406c610de937261d03e8c5fc4c6034"
+    },
+    "event_support/test20/dvSave-2024_06_26_18_30_45.npz": {
+      "bytes": 366516,
+      "sha256": "96b271f1523b3a042fa05f87a13ae6ebe533d2db15cf2575d06ea1c0bfc05241"
+    },
+    "event_support/test20/dvSave-2024_06_28_11_39_40.npz": {
+      "bytes": 642891,
+      "sha256": "9cfb956714c8c6f490ecc255f214a17697999e7bcf88c2e76b813bdcf8a6f861"
+    },
+    "event_support/test20/dvSave-2024_06_28_12_29_03.npz": {
+      "bytes": 57742,
+      "sha256": "c1d72c8bc5cdf5a77b83f807e8c7d941cfa74dca44ba841fd0604086b23d4551"
+    },
+    "event_support/test20/dvSave-2024_06_28_12_44_53.npz": {
+      "bytes": 105732,
+      "sha256": "a4f3cd41ce9f7fdee1f346e01607c3fcf6ad9696067aca66687e5d6a2c702f4c"
+    },
+    "event_support/test20/dvSave-2024_07_13_11_09_04.npz": {
+      "bytes": 351061,
+      "sha256": "00847dd8940771eb7c137f5837db6c0e091c71e02d0c4b3432c59e02b619dea5"
+    },
+    "event_support/test20/dvSave-2024_07_13_11_12_04.npz": {
+      "bytes": 381725,
+      "sha256": "87267d21118e9e6fc77e2d6eab631f221a29c648ee46b74b9cf0eaf1c11f3c7c"
+    },
+    "event_support/test20/dvSave-2024_07_13_11_57_13.npz": {
+      "bytes": 232317,
+      "sha256": "6c37d16f8ea33b99912e6565d316fcd8515457b7d888175353b20041fc00819d"
+    },
+    "event_support/test20/dvSave-2024_07_13_12_13_08.npz": {
+      "bytes": 1142927,
+      "sha256": "072a845735832bd2e3af9c3331f990a81e2c420d9bcee90b2088d50a8f4d6f4c"
+    },
+    "event_support/train19/dvSave-2024_06_03_19_25_56.npz": {
+      "bytes": 2618240,
+      "sha256": "97b338858ef021b1cffc95869ca1b289c3ae71483ad5e3a5c1e8f5f0532bb207"
+    },
+    "event_support/train19/dvSave-2024_06_04_18_13_19.npz": {
+      "bytes": 747674,
+      "sha256": "0c1e964a1859cbb074278488b4906f3fbaa8fef332f1864bbb8b8e72a1454d6f"
+    },
+    "event_support/train19/dvSave-2024_06_05_11_54_07.npz": {
+      "bytes": 214003,
+      "sha256": "ad79b912106023612ce5d1dee4a5747dd899bc6ef57d0439679f9ec1827e76d0"
+    },
+    "event_support/train19/dvSave-2024_06_05_18_19_55.npz": {
+      "bytes": 2174245,
+      "sha256": "02ecd4be2b78a1e8bec98b06d894edb7b61818113ed540e42912211d82519b13"
+    },
+    "event_support/train19/dvSave-2024_06_07_11_25_12.npz": {
+      "bytes": 2863398,
+      "sha256": "77730e9325367dde295428de42d2c6c791013d222f18aa26a8c131bf99aebfaf"
+    },
+    "event_support/train19/dvSave-2024_06_07_18_15_42.npz": {
+      "bytes": 342103,
+      "sha256": "63cf70b148db9bb16102e4aa00f53c03f48203ac8a37f596cb58fe0fae95b41e"
+    },
+    "event_support/train19/dvSave-2024_06_12_18_06_32.npz": {
+      "bytes": 607002,
+      "sha256": "72a6f598ab04bdaa815f0298a730bc9da9ba76711aedc4c05deb2efc5f3b38ae"
+    },
+    "event_support/train19/dvSave-2024_06_13_09_40_13.npz": {
+      "bytes": 4007884,
+      "sha256": "8b99897dc161d2c69a41beb79e7bd64c9e6021885b3dd980780035d24e10f10d"
+    },
+    "event_support/train19/dvSave-2024_06_17_17_20_44.npz": {
+      "bytes": 1015195,
+      "sha256": "5cc64bf3cef4841a9eba67501fedd35e957cef9d0be3e11032ab58accacc4171"
+    },
+    "event_support/train19/dvSave-2024_06_17_18_20_01.npz": {
+      "bytes": 293832,
+      "sha256": "7d6a522dc3ed8e0c000f9c3313f0fcf8fce2b4ec577da27e1fd22876e2f4a24c"
+    },
+    "event_support/train19/dvSave-2024_06_18_11_29_48.npz": {
+      "bytes": 854956,
+      "sha256": "aeeaa722ce74fc0f8dfc3959ec6ce8ad5db52857803e4b53e1c2f9a1531fd2c8"
+    },
+    "event_support/train19/dvSave-2024_06_19_17_26_18.npz": {
+      "bytes": 278591,
+      "sha256": "588577fc64ef03416b668772321ae1ed3069d113c1ffdedc1db97b9d285b1ec7"
+    },
+    "event_support/train19/dvSave-2024_06_20_11_24_48.npz": {
+      "bytes": 2221000,
+      "sha256": "d8c2dcf32c7577ff2cbf3aeccb765ad42e0ae89c06037d61f18cdb7726a4f7d8"
+    },
+    "event_support/train19/dvSave-2024_06_20_19_48_11.npz": {
+      "bytes": 189179,
+      "sha256": "054a112067d9b4639d6b8faf7f729866efe98e78dd1f690bd9d742a2f4d8af3c"
+    },
+    "event_support/train19/dvSave-2024_06_26_17_38_16.npz": {
+      "bytes": 541831,
+      "sha256": "b253e284c7b8f9665f71f9434ecec4f9fcf0ec192067c475b463b4e39c09a0ab"
+    },
+    "event_support/train19/dvSave-2024_06_26_18_35_59.npz": {
+      "bytes": 362970,
+      "sha256": "ff2dce61f63f4aa1c29b79ee479f901ec8dcb615e389a8cafda11c95e21cb576"
+    },
+    "event_support/train19/dvSave-2024_06_28_11_08_18.npz": {
+      "bytes": 129095,
+      "sha256": "1667b882d6d97617d820ddaaeb7f436da9e97c42ca620f481c471cba955e8b04"
+    },
+    "event_support/train19/dvSave-2024_06_28_11_52_29.npz": {
+      "bytes": 746902,
+      "sha256": "5fc3bccd8533fd51abcc3e62f771af469b16ed4f3c1739def334afa8b50ed87e"
+    },
+    "event_support/train19/dvSave-2024_07_13_12_22_34.npz": {
+      "bytes": 248080,
+      "sha256": "2cbb9a5e437f5ae2dbcd0b1fe32d2cb521fcabe1a1e25466d322651f24e9f263"
+    },
+    "FORMAT.json": {
+      "bytes": 506,
+      "sha256": "3b4f6f8be694626ff988c5a2306b694ce70b6a251296f675198a6c2543853027"
+    },
+    "metadata.json": {
+      "bytes": 5081,
+      "sha256": "4a7b47b7cd75354d742f56b3b912b97900142855343416bedb8edbfc27958bd8"
+    },
+    "training_observations.json": {
+      "bytes": 2910,
+      "sha256": "17991ef0152092d5819d6095ce058725fa012c7bc79014161315e045b9bbb708"
+    },
+    "training_observations.npz": {
+      "bytes": 50590043,
+      "sha256": "6f463de8255e3d548e4b141a17135c386980a524a5522c6544eba7591180cf3a"
+    },
+    "training_tracks/holdout6/dvSave-2024_06_05_16_04_40.txt": {
+      "bytes": 547810,
+      "sha256": "10eff780a20f2d9386047ce6cebf7e940b9ad724beb4f2b3bf9853a712ada8bc"
+    },
+    "training_tracks/holdout6/dvSave-2024_06_07_18_32_02.txt": {
+      "bytes": 222706,
+      "sha256": "03ec1cc27645a551e5cb0e30f30ced1457e032900361e6f9a602b64a2a8a0036"
+    },
+    "training_tracks/holdout6/dvSave-2024_06_17_18_07_36.txt": {
+      "bytes": 199282,
+      "sha256": "343712fb75ab6b320eef6408b7ec77ea369fdedaad58e878512f30d93210fbb0"
+    },
+    "training_tracks/holdout6/dvSave-2024_06_19_18_15_46.txt": {
+      "bytes": 181723,
+      "sha256": "98190afb07361c0b713d5a29663893fa868297b24a6e2b98a903e9b809048f71"
+    },
+    "training_tracks/holdout6/dvSave-2024_06_26_18_25_35.txt": {
+      "bytes": 202022,
+      "sha256": "361ab05dc3f5da4066f3caf0a6a8adf2d6f49eb63d32e4f0e555f42f657ed06b"
+    },
+    "training_tracks/holdout6/dvSave-2024_07_13_11_43_55.txt": {
+      "bytes": 124319,
+      "sha256": "7a2d89fd7a84ae0210aad8b86a972418b581b2a5073b19e5239ef0c43bdbb34b"
+    },
+    "training_tracks/train19/dvSave-2024_06_03_19_25_56.txt": {
+      "bytes": 591044,
+      "sha256": "a167207710d7466e1cc7d31eabb0e153ebbe014ec2b99e6787258e95a48a9711"
+    },
+    "training_tracks/train19/dvSave-2024_06_04_18_13_19.txt": {
+      "bytes": 213246,
+      "sha256": "5606eea0cb1be68ff41cb7c19a64c08389af371a5335a462d7475304f45e60ae"
+    },
+    "training_tracks/train19/dvSave-2024_06_05_11_54_07.txt": {
+      "bytes": 64202,
+      "sha256": "829ea610a46ea1cefdba58f4a3b70fbaaf0225dd13545f0815688481781a725d"
+    },
+    "training_tracks/train19/dvSave-2024_06_05_18_19_55.txt": {
+      "bytes": 334738,
+      "sha256": "47db8aac3343a7124388d9655bb48cd589e5029caf54ebb5530465c8fea6493f"
+    },
+    "training_tracks/train19/dvSave-2024_06_07_11_25_12.txt": {
+      "bytes": 386905,
+      "sha256": "5635883e0cba4812573f132ee056af6b9b79a5a00d6ec63f557d8d9a8c8bd028"
+    },
+    "training_tracks/train19/dvSave-2024_06_07_18_15_42.txt": {
+      "bytes": 116513,
+      "sha256": "86d0c5a36c9dbe2d2b0da42359c1b2813d3e8aec6d4c87e9e2f9c5d84da55784"
+    },
+    "training_tracks/train19/dvSave-2024_06_12_18_06_32.txt": {
+      "bytes": 156474,
+      "sha256": "754a1c564433c497a08facd925ec654c5f859be15a9282b5bbd3c21f7b7f4ebc"
+    },
+    "training_tracks/train19/dvSave-2024_06_13_09_40_13.txt": {
+      "bytes": 644933,
+      "sha256": "389bfa74b00c0be521bf2774ff2c20bffb274d53278fb79955405df3b5538604"
+    },
+    "training_tracks/train19/dvSave-2024_06_17_17_20_44.txt": {
+      "bytes": 293148,
+      "sha256": "f6ae0cb220231f5ff2923515b998a8585e4b0d3ecf31d7f9e4335986e256a90b"
+    },
+    "training_tracks/train19/dvSave-2024_06_17_18_20_01.txt": {
+      "bytes": 96926,
+      "sha256": "918bc52127e1fc62240b195462f74e5a6af168bec4ded098ff0a2a4448e79f4b"
+    },
+    "training_tracks/train19/dvSave-2024_06_18_11_29_48.txt": {
+      "bytes": 178391,
+      "sha256": "523197a5bd6c5d3b52249cc76d3aff2d644ad6a7061eb95319e94efbc00c00f7"
+    },
+    "training_tracks/train19/dvSave-2024_06_19_17_26_18.txt": {
+      "bytes": 80892,
+      "sha256": "dbc88d2ca1aeb6dc52ce1b2296e4f09d5fabbe81371e27263d819092f48a7cbc"
+    },
+    "training_tracks/train19/dvSave-2024_06_20_11_24_48.txt": {
+      "bytes": 403279,
+      "sha256": "ba1b6eab7b88754f890dd5a6e5b3e8f197b9eba6e46f48236c120f170d11f9bb"
+    },
+    "training_tracks/train19/dvSave-2024_06_20_19_48_11.txt": {
+      "bytes": 74870,
+      "sha256": "7e7e3734670bf7427268fce5108307b0232830a12b861731e2ce589483301175"
+    },
+    "training_tracks/train19/dvSave-2024_06_26_17_38_16.txt": {
+      "bytes": 128898,
+      "sha256": "5473e25fa481d6b30d4696a400cbced918eea0f5a3fe6e9fe4eb6f3389006989"
+    },
+    "training_tracks/train19/dvSave-2024_06_26_18_35_59.txt": {
+      "bytes": 120414,
+      "sha256": "820b72b485e4082f7d7515699c39879ea4190c3fc50278840ccd068109e29e08"
+    },
+    "training_tracks/train19/dvSave-2024_06_28_11_08_18.txt": {
+      "bytes": 50822,
+      "sha256": "760ec8c7c1ad2259cf645a75b2db3240e171c488cd489799d2f5f1d60b120f53"
+    },
+    "training_tracks/train19/dvSave-2024_06_28_11_52_29.txt": {
+      "bytes": 126633,
+      "sha256": "647bf9082d4ac20daca935834275f75ce4275ab9e98529d8958a6ece08a8eb4d"
+    },
+    "training_tracks/train19/dvSave-2024_07_13_12_22_34.txt": {
+      "bytes": 90734,
+      "sha256": "01ec7de299c5612976a11640cdbb9b31eb97c41cb698485be620763b5748c687"
+    }
+  }
+}

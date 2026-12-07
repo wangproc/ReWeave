@@ -1,0 +1,17 @@
+diff --git a/FEMOT/models/backbone.py b/FEMOT/models/backbone.py
+--- a/FEMOT/models/backbone.py
++++ b/FEMOT/models/backbone.py
+@@ -59 +59,2 @@
+-    def __init__(self, backbone_name: str, train_backbone: bool, return_interm_layers: bool):
++    def __init__(self, backbone_name: str, train_backbone: bool,
++                 return_interm_layers: bool, pretrained: bool = True):
+@@ -70 +71,2 @@
+-        backbone = resnet50(weights=ResNet50_Weights.DEFAULT, norm_layer=FrozenBatchNorm2d)
++        weights = ResNet50_Weights.DEFAULT if pretrained else None
++        backbone = resnet50(weights=weights, norm_layer=FrozenBatchNorm2d)
+@@ -136 +138,4 @@
+-    backbone = Backbone(backbone_name=config["BACKBONE"], train_backbone=True, return_interm_layers=True)
++    backbone = Backbone(backbone_name=config["BACKBONE"],
++                        train_backbone=True,
++                        return_interm_layers=True,
++                        pretrained=config.get("PRETRAINED_BACKBONE", True))

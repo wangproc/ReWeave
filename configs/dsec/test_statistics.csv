@@ -1,0 +1,14 @@
+sequence,frames,raw_boxes,valid_boxes,removed_boxes,tracks
+thun_01_a,197,761,715,46,13
+thun_01_b,1079,3504,3497,7,32
+thun_02_a,3901,50963,50169,794,862
+interlaken_00_a,1143,1682,1682,0,21
+interlaken_00_b,1617,1864,1863,1,26
+interlaken_01_a,2263,4207,4192,15,50
+zurich_city_12_a,765,2756,2739,17,45
+zurich_city_13_a,379,1497,1489,8,24
+zurich_city_13_b,315,2667,2628,39,40
+zurich_city_14_a,439,2124,2090,34,40
+zurich_city_14_b,577,2981,2919,62,68
+zurich_city_14_c,1191,5651,5567,84,100
+zurich_city_15_a,1239,8836,8778,58,112

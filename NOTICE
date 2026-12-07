@@ -1,0 +1,11 @@
+ReWeave: Remember and Revise: Multi-Object Tracking Using Frames and Events.
+
+Dataset and pretrained detector resources remain subject to their providers'
+terms. FEMOT and the FEMOTR checkpoint are provided by Event-AHU/FEMOT.
+The regional ResNet-18 backbone is provided by PyTorch/torchvision.
+DSEC-Detection supplies the DSEC identity annotation resources and split lists.
+
+OpenCV supplies the DIS optical-flow solver. SciPy supplies numerical
+optimization and sparse bipartite matching. TrackEval supplies HOTA, CLEAR
+and Identity evaluation implementations. The download links in README.md
+point to the respective official resources.

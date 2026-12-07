@@ -1,0 +1,19 @@
+diff --git a/FEMOT/models/memotr.py b/FEMOT/models/memotr.py
+--- a/FEMOT/models/memotr.py
++++ b/FEMOT/models/memotr.py
+@@ -1,5 +1,6 @@
+ # @Author       : Ruopeng Gao
+ # @Date         : 2022/9/4
++from __future__ import annotations
+ import os
+ import math
+ import torch
+diff --git a/FEMOT/models/query_updater.py b/FEMOT/models/query_updater.py
+--- a/FEMOT/models/query_updater.py
++++ b/FEMOT/models/query_updater.py
+@@ -1,4 +1,5 @@
+ # Copyright (c) Ruopeng Gao. All Rights Reserved.
++from __future__ import annotations
+ import os
+ import math
+ import torch

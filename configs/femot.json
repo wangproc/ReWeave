@@ -1,0 +1,26 @@
+{
+  "association": {
+    "high_threshold": 0.2,
+    "low_threshold": 0.1,
+    "new_track_threshold": 0.3,
+    "stage1_iou_threshold": 0.3,
+    "low_iou_threshold": 0.5,
+    "class_mismatch_penalty": 0.25,
+    "observation_velocity_momentum": 0.8,
+    "max_age": 30,
+    "min_hits": 1,
+    "appearance_weight": 1.5,
+    "appearance_momentum": 0.9,
+    "appearance_min_similarity": 0.5,
+    "appearance_min_margin": 0.05,
+    "memory_weight": 0.5,
+    "memory_length": 4
+  },
+  "quality_threshold": 0.7,
+  "coarse_link_threshold": 0.5,
+  "coarse_max_gap": 30,
+  "tracklet_length": 5,
+  "max_gap": 10,
+  "link_threshold": 0.5,
+  "default_seed": 313
+}

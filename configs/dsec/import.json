@@ -1,0 +1,20 @@
+{
+  "classes": [
+    "pedestrian",
+    "rider",
+    "car",
+    "bus",
+    "truck",
+    "bicycle",
+    "motorcycle",
+    "train"
+  ],
+  "annotation_source": "DSEC-Detection object_detections/left/tracks.npy",
+  "identity_annotation": "Tracking-generated trajectories with manual correction, provided by DSEC-Detection",
+  "timestamp_unit": "microseconds",
+  "sources": {
+    "dataset": "https://dsec.ifi.uzh.ch/",
+    "annotations_and_split": "https://github.com/uzh-rpg/dsec-det"
+  },
+  "box_coordinates": "left-image coordinates"
+}

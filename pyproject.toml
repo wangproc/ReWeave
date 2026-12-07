@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "reweave"
+version = "1.0.0"
+description = "Remember and Revise: Multi-Object Tracking Using Frames and Events"
+requires-python = ">=3.9"
+[tool.setuptools.packages.find]
+include = ["reweave*"]

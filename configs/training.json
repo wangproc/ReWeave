@@ -1,0 +1,56 @@
+{
+  "MCIM": {
+    "epochs": 12,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.001,
+    "batch_size": 512,
+    "seed": 303,
+    "train_pair_seed": 101,
+    "validation_pair_seed": 202,
+    "train_anchor_limit": 40000,
+    "validation_anchor_limit": 16000,
+    "memory_length": 4,
+    "history_window_frames": 30,
+    "negative_time_window_frames": 2,
+    "history_contamination_probability": 0.1,
+    "history_contamination_fraction": 0.15,
+    "checkpoint_metric": "validation ROC-AUC"
+  },
+  "quality": {
+    "regressor_iterations": 120,
+    "classifier_iterations": 160,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 30,
+    "l2_regularization": 2,
+    "early_stopping": false,
+    "quality_iou": 0.5,
+    "link_identity_purity": 0.7
+  },
+  "EIR": {
+    "iterations": 160,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 60,
+    "learning_rate": 0.08,
+    "l2_regularization": 2,
+    "early_stopping": false,
+    "seed": 313,
+    "sample_limit": 500000,
+    "competition_weight": 4,
+    "identity_purity": 0.6
+  },
+  "query_projection": {
+    "epochs": 50,
+    "embedding_dim": 96,
+    "train_sequences": "configs/train60.txt",
+    "validation_sequences": "configs/train10_holdout.txt",
+    "seed": 20260827
+  },
+  "observation_calibration": {
+    "epochs": 30,
+    "batch_size": 4096,
+    "negative_ratio": 4,
+    "learning_rate": 0.001,
+    "seed": 20260908
+  }
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "sequence": "thun_01_a",
+    "frames": 197,
+    "raw_boxes": 761,
+    "valid_boxes": 715,
+    "removed_boxes": 46,
+    "tracks": 13
+  },
+  {
+    "sequence": "thun_01_b",
+    "frames": 1079,
+    "raw_boxes": 3504,
+    "valid_boxes": 3497,
+    "removed_boxes": 7,
+    "tracks": 32
+  },
+  {
+    "sequence": "thun_02_a",
+    "frames": 3901,
+    "raw_boxes": 50963,
+    "valid_boxes": 50169,
+    "removed_boxes": 794,
+    "tracks": 862
+  },
+  {
+    "sequence": "interlaken_00_a",
+    "frames": 1143,
+    "raw_boxes": 1682,
+    "valid_boxes": 1682,
+    "removed_boxes": 0,
+    "tracks": 21
+  },
+  {
+    "sequence": "interlaken_00_b",
+    "frames": 1617,
+    "raw_boxes": 1864,
+    "valid_boxes": 1863,
+    "removed_boxes": 1,
+    "tracks": 26
+  },
+  {
+    "sequence": "interlaken_01_a",
+    "frames": 2263,
+    "raw_boxes": 4207,
+    "valid_boxes": 4192,
+    "removed_boxes": 15,
+    "tracks": 50
+  },
+  {
+    "sequence": "zurich_city_12_a",
+    "frames": 765,
+    "raw_boxes": 2756,
+    "valid_boxes": 2739,
+    "removed_boxes": 17,
+    "tracks": 45
+  },
+  {
+    "sequence": "zurich_city_13_a",
+    "frames": 379,
+    "raw_boxes": 1497,
+    "valid_boxes": 1489,
+    "removed_boxes": 8,
+    "tracks": 24
+  },
+  {
+    "sequence": "zurich_city_13_b",
+    "frames": 315,
+    "raw_boxes": 2667,
+    "valid_boxes": 2628,
+    "removed_boxes": 39,
+    "tracks": 40
+  },
+  {
+    "sequence": "zurich_city_14_a",
+    "frames": 439,
+    "raw_boxes": 2124,
+    "valid_boxes": 2090,
+    "removed_boxes": 34,
+    "tracks": 40
+  },
+  {
+    "sequence": "zurich_city_14_b",
+    "frames": 577,
+    "raw_boxes": 2981,
+    "valid_boxes": 2919,
+    "removed_boxes": 62,
+    "tracks": 68
+  },
+  {
+    "sequence": "zurich_city_14_c",
+    "frames": 1191,
+    "raw_boxes": 5651,
+    "valid_boxes": 5567,
+    "removed_boxes": 84,
+    "tracks": 100
+  },
+  {
+    "sequence": "zurich_city_15_a",
+    "frames": 1239,
+    "raw_boxes": 8836,
+    "valid_boxes": 8778,
+    "removed_boxes": 58,
+    "tracks": 112
+  }
+]

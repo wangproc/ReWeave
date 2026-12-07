@@ -1,0 +1,33 @@
+{
+  "FEMOTR": {
+    "url": "https://pan.baidu.com/s/1Mr9kE0Qr5L-PUcxNgZ51WQ?pwd=AHUE",
+    "filename": "checkpoint_12.pth",
+    "sha256": "f20b419d774cea3c867ceace79379559ea4af29e4ba6c29dae50411c85021f29"
+  },
+  "regional_backbone": {
+    "url": "https://download.pytorch.org/models/resnet18-5c106cde.pth",
+    "filename": "resnet18-5c106cde.pth"
+  },
+  "detector_inference": {
+    "state": "empty track queries for each frame",
+    "score_threshold": 0.01,
+    "image_height": 800,
+    "image_width": 1536,
+    "layer": "final"
+  },
+  "regional_features": {
+    "trunk": "ResNet18 through layer2",
+    "spatial_scale": 0.125,
+    "roi_size": [
+      2,
+      2
+    ],
+    "sampling_ratio": 2,
+    "aligned": true,
+    "normalization": "L2 per modality",
+    "modality_dimensions": [
+      128,
+      128
+    ]
+  }
+}

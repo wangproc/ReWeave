@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+outputs/
+datasets/
+third_party/
+data/femot/
+checkpoints/mcim.pt
+checkpoints/eir.joblib

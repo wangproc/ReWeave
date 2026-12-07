@@ -1,0 +1,53 @@
+diff --git a/FEMOT/train_engine.py b/FEMOT/train_engine.py
+--- a/FEMOT/train_engine.py
++++ b/FEMOT/train_engine.py
+@@ -1,5 +1,6 @@
+ # @Author       : Ruopeng Gao
+ # @Date         : 2022/7/5
++from __future__ import annotations
+ import os
+ import time
+ import torch
+diff --git a/FEMOT/log/logger.py b/FEMOT/log/logger.py
+--- a/FEMOT/log/logger.py
++++ b/FEMOT/log/logger.py
+@@ -1,6 +1,7 @@
+ # @Author       : Ruopeng Gao
+ # @Date         : 2022/7/5
+ # @Description  : Logger will log information.
++from __future__ import annotations
+ import os
+ import json
+ import argparse
+diff --git a/FEMOT/log/log.py b/FEMOT/log/log.py
+--- a/FEMOT/log/log.py
++++ b/FEMOT/log/log.py
+@@ -5 +5,2 @@
++from __future__ import annotations
+ import torch.distributed
+diff --git a/FEMOT/structures/track_instances.py b/FEMOT/structures/track_instances.py
+--- a/FEMOT/structures/track_instances.py
++++ b/FEMOT/structures/track_instances.py
+@@ -2 +2,2 @@
++from __future__ import annotations
+ import torch
+diff --git a/FEMOT/data/transforms.py b/FEMOT/data/transforms.py
+--- a/FEMOT/data/transforms.py
++++ b/FEMOT/data/transforms.py
+@@ -9,5 +9,6 @@
+ # Copyright (c) Facebook, Inc. and its affiliates. All Rights Reserved
+ # ------------------------------------------------------------------------
++from __future__ import annotations
+ import random
+ import torch
+ import torchvision.transforms as T
+diff --git a/FEMOT/models/criterion.py b/FEMOT/models/criterion.py
+--- a/FEMOT/models/criterion.py
++++ b/FEMOT/models/criterion.py
+@@ -9,5 +9,6 @@
+ # Copyright (c) Facebook, Inc. and its affiliates. All Rights Reserved
+ # ------------------------------------------------------------------------
++from __future__ import annotations
+ import torch
+ import torch.nn as nn
+ import torch.nn.functional as F
